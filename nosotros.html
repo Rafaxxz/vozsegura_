@@ -11,10 +11,11 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nosotros: misión, visión y equipo | VozSegura" />
   <meta property="og:description" content="Conoce la propuesta de valor, misión, visión, valores y el equipo detrás de VozSegura." />
-  <meta property="og:image" content="assets/img/vozy-mascota.png" />
+  <meta property="og:image" content="assets/img/logo-vozsegura.png" />
   <meta property="og:locale" content="es_PE" />
 
-  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+  <link rel="icon" type="image/png" href="assets/img/icono-vozsegura.png" />
+  <link rel="apple-touch-icon" href="assets/img/icono-vozsegura.png" />
 
   <!-- Fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -47,9 +48,9 @@
        HEADER
        ========================================================= -->
   <header class="fixed top-0 left-0 right-0 w-full z-40 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.06)]">
-    <div class="h-20 max-w-[1200px] xl:max-w-[1360px] 2xl:max-w-[1480px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-space-sm">
+    <div class="h-20 max-w-[1200px] xl:max-w-[1360px] 2xl:max-w-[1600px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-space-sm">
       <a href="index.html" class="flex items-center gap-space-sm shrink-0" aria-label="VozSegura, ir al inicio">
-        <span class="w-11 h-11 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-[0_2px_8px_-2px_rgba(15,23,42,0.12)]"><span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span></span>
+        <img src="assets/img/icono-vozsegura.png" alt="" class="w-12 h-12 rounded-xl bg-white object-cover ring-1 ring-primary-fixed shadow-[0_2px_8px_-2px_rgba(15,23,42,0.12)]" width="48" height="48" />
         <span class="flex flex-col">
           <span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold leading-none">VozSegura</span>
           <span class="font-label-sm text-label-sm text-secondary leading-none mt-1">Escudo Anti-Fraude IA</span>
@@ -69,11 +70,11 @@
 
       <div class="flex items-center gap-space-sm shrink-0">
         <button type="button" data-open-test data-track="click_hero_test_button" data-track-location="header"
-                class="hidden md:inline-flex xl:hidden 2xl:inline-flex items-center justify-center min-h-[52px] px-space-md bg-surface-container-lowest text-primary-container font-label-lg text-label-lg rounded-lg whitespace-nowrap shadow-[0_2px_8px_-2px_rgba(15,23,42,0.12)] hover:bg-surface-container-low hover:text-primary transition-all">Probar Test Gratis</button>
+                class="hidden md:inline-flex xl:hidden min-[1680px]:inline-flex items-center justify-center min-h-[52px] px-space-md bg-surface-container-lowest text-primary-container font-label-lg text-label-lg rounded-lg whitespace-nowrap shadow-[0_2px_8px_-2px_rgba(15,23,42,0.12)] hover:bg-surface-container-low hover:text-primary transition-all">Probar Test Gratis</button>
         <a href="descarga.html" data-track="click_download_cta" data-track-location="header"
            class="hidden sm:inline-flex items-center justify-center gap-2 min-h-[52px] px-space-md bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg whitespace-nowrap shadow-[0_4px_12px_-2px_rgba(29,78,216,0.35)] hover:bg-primary transition-all">
           <span class="material-symbols-outlined text-[22px]" aria-hidden="true">download</span>
-          <span class="leading-tight text-left">Descarga la App<span class="hidden 2xl:inline"> Gratis</span></span>
+          <span class="leading-tight text-left">Descarga la App<span class="hidden min-[1680px]:inline"> Gratis</span></span>
         </a>
         <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"
                 class="xl:hidden w-[52px] h-[52px] rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
@@ -106,55 +107,57 @@
     <!-- =========================================================
          7. NOSOTROS: propuesta de valor, misión, visión, valores y equipo
          ========================================================= -->
-    <section id="nosotros" class="w-full py-space-2xl bg-gradient-to-b from-surface-container-lowest via-surface-container-low to-surface-container-lowest" aria-labelledby="nosotros-titulo">
-      <div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin flex flex-col gap-space-lg">
+    <section id="nosotros" class="w-full py-space-lg lg:py-space-xl bg-gradient-to-b from-surface-container-lowest via-surface-container-low to-surface-container-lowest" aria-labelledby="nosotros-titulo">
+      <div class="max-w-[1200px] 2xl:max-w-[1320px] mx-auto px-margin-mobile md:px-margin flex flex-col gap-space-md lg:gap-space-lg">
 
         <!-- Marca + propuesta de valor -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
-          <div class="lg:col-span-7 rounded-3xl bg-surface-container-lowest shadow-md p-space-lg md:p-space-xl flex flex-col sm:flex-row items-center gap-space-lg overflow-hidden">
-            <div class="flex-1 flex flex-col gap-space-sm text-center sm:text-left">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md lg:gap-space-lg items-stretch">
+          <div class="lg:col-span-7 rounded-3xl bg-surface-container-lowest shadow-md p-space-lg xl:p-space-xl flex flex-col sm:flex-row items-center gap-space-md lg:gap-space-lg overflow-hidden">
+            <div class="flex-1 min-w-0 flex flex-col gap-space-xs text-center sm:text-left">
               <span class="font-label-md text-label-md uppercase tracking-wider text-primary font-bold">Quiénes somos</span>
-              <h2 id="nosotros-titulo" class="font-display text-display-mobile md:text-display font-extrabold text-primary">Voz<span class="text-secondary">Segura</span></h2>
-              <p class="font-headline-sm text-headline-sm text-on-surface font-bold">Voz verificada, tranquilidad asegurada.</p>
+              <h2 id="nosotros-titulo" class="font-display text-display-mobile md:text-display xl:text-[56px] xl:leading-[64px] font-extrabold text-primary">Voz<span class="text-secondary">Segura</span></h2>
+              <p class="font-headline-sm text-headline-sm xl:text-headline-md text-on-surface font-bold">Voz verificada, tranquilidad asegurada.</p>
               <p class="font-body-md text-body-md text-on-surface-variant">Nacimos para que ningún padre o abuelo vuelva a perder sus ahorros por una voz falsa que suena igual a la de su hijo.</p>
             </div>
-            <img src="assets/img/vozy-mascota.png" alt="Vozy, la mascota de VozSegura: un abuelo sonriente con un escudo" class="w-44 sm:w-52 shrink-0 rounded-2xl" width="208" height="235" loading="lazy" />
+            <div class="shrink-0 w-40 h-40 sm:w-44 sm:h-44 xl:w-52 xl:h-52 rounded-full bg-gradient-to-br from-primary-fixed to-surface-container-lowest flex items-end justify-center overflow-hidden">
+              <img src="assets/img/vozy-escudo.png" alt="Vozy, la mascota de VozSegura: un abuelo sonriente con un escudo de voz" class="w-[92%] h-auto" width="600" height="633" loading="lazy" />
+            </div>
           </div>
 
-          <div class="lg:col-span-5 rounded-3xl bg-primary text-on-primary shadow-xl p-space-lg md:p-space-xl flex flex-col gap-space-sm justify-center">
+          <div class="lg:col-span-5 rounded-3xl bg-primary text-on-primary shadow-xl p-space-lg xl:p-space-xl flex flex-col gap-space-sm justify-center">
             <span class="inline-flex items-center gap-2 self-start px-space-md py-1.5 rounded-full bg-white/15 font-label-md text-label-md font-bold">
               <span class="material-symbols-outlined text-[22px]" aria-hidden="true">target</span> Propuesta de Valor
             </span>
-            <p class="font-body-lg text-body-lg">Una app con inteligencia artificial que <strong>detecta en tiempo real las voces clonadas</strong> en las llamadas de adultos mayores, avisa a sus hijos al instante y los acompaña con un asistente paciente, para que cada familia conteste el teléfono sin miedo.</p>
+            <p class="font-body-md text-body-md 2xl:text-body-lg">Una app con inteligencia artificial que <strong>detecta en tiempo real las voces clonadas</strong> en las llamadas a adultos mayores, avisa al instante a su familia y los guía con <strong>Vozy, su asistente de IA</strong>, para que nunca pierdan los ahorros de toda su vida por una voz falsa.</p>
           </div>
         </div>
 
         <!-- Misión, visión, valores y video -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg items-stretch">
-          <article class="rounded-2xl bg-secondary-container/30 p-space-lg flex flex-col gap-space-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md lg:gap-space-lg items-stretch">
+          <article class="rounded-2xl bg-secondary-container/30 p-space-md xl:p-space-lg flex flex-col gap-space-sm">
             <h3 class="inline-flex items-center gap-2 self-start px-space-md py-1.5 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-bold">
               <span class="material-symbols-outlined text-[22px]" aria-hidden="true">flag</span> Misión
             </h3>
-            <p class="font-body-md text-body-md text-on-surface">Proteger a los adultos mayores y a sus familias de las estafas telefónicas con voz clonada por IA, con tecnología simple, educación preventiva y una red de cuidado que los acompaña en cada llamada.</p>
+            <p class="font-body-md text-body-md xl:text-body-sm 2xl:text-body-md text-on-surface">Proteger a los adultos mayores y a sus familias de las estafas telefónicas con voz clonada por IA, con tecnología simple, educación preventiva y una red de cuidado que los acompaña en cada llamada.</p>
           </article>
 
-          <article class="rounded-2xl bg-primary-fixed/60 p-space-lg flex flex-col gap-space-sm">
+          <article class="rounded-2xl bg-primary-fixed/60 p-space-md xl:p-space-lg flex flex-col gap-space-sm">
             <h3 class="inline-flex items-center gap-2 self-start px-space-md py-1.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold">
               <span class="material-symbols-outlined text-[22px]" aria-hidden="true">visibility</span> Visión
             </h3>
-            <p class="font-body-md text-body-md text-on-surface">Ser la plataforma líder en Latinoamérica en protección contra el fraude de voz, reconocida por devolverle a millones de familias la confianza al contestar el teléfono.</p>
+            <p class="font-body-md text-body-md xl:text-body-sm 2xl:text-body-md text-on-surface">Ser la plataforma líder en Latinoamérica en protección contra el fraude de voz, reconocida por devolverle a millones de familias la confianza al contestar el teléfono.</p>
           </article>
 
-          <article class="rounded-2xl bg-amber-50 p-space-lg flex flex-col gap-space-sm">
+          <article class="rounded-2xl bg-amber-50 p-space-md xl:p-space-lg flex flex-col gap-space-sm">
             <h3 class="inline-flex items-center gap-2 self-start px-space-md py-1.5 rounded-full bg-amber-500 text-on-surface font-label-lg text-label-lg font-bold">
               <span class="material-symbols-outlined text-[22px]" aria-hidden="true">diamond</span> Valores
             </h3>
-            <ul class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface">
-                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[22px] mt-0.5" aria-hidden="true">check_circle</span><span>Protección con dignidad: nunca culpamos a nuestros mayores</span></li>
-                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[22px] mt-0.5" aria-hidden="true">check_circle</span><span>Privacidad ante todo: no guardamos tus conversaciones</span></li>
-                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[22px] mt-0.5" aria-hidden="true">check_circle</span><span>Accesibilidad sin excepciones</span></li>
-                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[22px] mt-0.5" aria-hidden="true">check_circle</span><span>Innovación con propósito</span></li>
-                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[22px] mt-0.5" aria-hidden="true">check_circle</span><span>Cercanía y confianza con cada familia</span></li>
+            <ul class="flex flex-col gap-1.5 font-body-sm text-body-sm text-on-surface">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[20px] mt-0.5" aria-hidden="true">check_circle</span><span><strong>Protección con dignidad:</strong> nunca culpamos a nuestros mayores</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[20px] mt-0.5" aria-hidden="true">check_circle</span><span><strong>Privacidad ante todo:</strong> no guardamos tus conversaciones</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[20px] mt-0.5" aria-hidden="true">check_circle</span><span>Accesibilidad sin excepciones</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[20px] mt-0.5" aria-hidden="true">check_circle</span><span>Innovación con propósito</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined icon-fill text-secondary text-[20px] mt-0.5" aria-hidden="true">check_circle</span><span>Cercanía y confianza con cada familia</span></li>
             </ul>
           </article>
 
@@ -163,20 +166,28 @@
               <span class="material-symbols-outlined icon-fill text-[22px]" aria-hidden="true">smart_display</span> Nuestro Video
             </h3>
             <!-- Para activar el video, pega en data-video-src el enlace "embed" de YouTube (ej. https://www.youtube.com/embed/ID) -->
-            <div id="intro-video" data-video-src="" class="relative flex-1 min-h-[220px] rounded-xl overflow-hidden bg-gradient-to-br from-primary to-primary-container">
-              <img src="assets/img/vozy-mascota.png" alt="" class="absolute left-3 bottom-0 h-[85%] rounded-t-xl opacity-95" loading="lazy" />
-              <span class="absolute top-3 right-3 font-headline-sm text-headline-sm font-extrabold text-on-primary">Voz<span class="text-secondary-fixed">Segura</span></span>
-              <button id="intro-video-play" type="button" aria-label="Reproducir video de presentación"
-                      class="absolute right-6 bottom-6 w-16 h-16 rounded-full bg-error text-on-error shadow-xl flex items-center justify-center hover:scale-105 transition-transform">
-                <span class="material-symbols-outlined icon-fill text-[40px]" aria-hidden="true">play_arrow</span>
-              </button>
-              <p id="intro-video-msg" role="status" class="hidden absolute inset-x-3 top-12 p-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-md">Nuestro video de presentación se estrena muy pronto.</p>
+            <div class="flex flex-col gap-space-sm">
+              <div id="intro-video" data-video-src="https://www.youtube.com/embed/HIu2BJMudDE?rel=0" class="relative w-full aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-primary to-primary-container shadow-inner">
+                <span class="absolute top-2 right-3 font-label-lg text-label-lg font-extrabold text-on-primary">Voz<span class="text-secondary-fixed">Segura</span></span>
+                <span class="absolute left-3 bottom-7 w-[38%] aspect-square rounded-full bg-surface-container-lowest/95 overflow-hidden flex items-end justify-center" aria-hidden="true">
+                  <img src="assets/img/vozy-escudo.png" alt="" class="w-[90%] h-auto" width="600" height="633" loading="lazy" />
+                </span>
+                <button id="intro-video-play" type="button" aria-label="Reproducir video de presentación"
+                        class="absolute left-[62%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full bg-error text-on-error shadow-xl flex items-center justify-center hover:scale-105 transition-transform">
+                  <span class="material-symbols-outlined icon-fill text-[36px]" aria-hidden="true">play_arrow</span>
+                </button>
+                <div class="absolute inset-x-3 bottom-2 flex items-center gap-2 font-label-sm text-[11px] leading-none text-on-primary/90" aria-hidden="true">
+                  <span>0:00</span><span class="flex-1 h-1 rounded-full bg-white/30"></span><span>0:44</span>
+                </div>
+                <p id="intro-video-msg" role="status" class="hidden absolute inset-x-3 top-1/2 -translate-y-1/2 p-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm text-center shadow-md">Nuestro video de presentación se estrena muy pronto.</p>
+              </div>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">Conoce en menos de un minuto cómo VozSegura protege a tu familia de las voces clonadas.</p>
             </div>
           </article>
         </div>
 
         <!-- Equipo -->
-        <div class="rounded-3xl bg-surface-container-lowest shadow-md p-space-lg md:p-space-xl flex flex-col gap-space-lg" aria-labelledby="equipo-titulo">
+        <div class="rounded-3xl bg-surface-container-lowest shadow-md p-space-lg flex flex-col gap-space-md" aria-labelledby="equipo-titulo">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
             <div>
               <h3 id="equipo-titulo" class="inline-flex items-center gap-2 px-space-md py-1.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold">
@@ -189,33 +200,33 @@
               Juntos por familias que contestan sin miedo
             </p>
           </div>
-          <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-lg">
-          <li class="flex flex-col items-center text-center gap-2">
-            <span class="w-24 h-24 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md font-extrabold shadow-md ring-4 ring-surface-container-lowest" aria-hidden="true">RP</span>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-space-md lg:gap-space-lg">
+          <li class="flex flex-col items-center text-center gap-1.5">
+            <img src="assets/img/equipo/rafael-pena.png" alt="Foto de Rafael Peña" class="w-24 h-24 rounded-full object-cover object-[50%_25%] bg-surface-container shadow-md ring-4 ring-primary-container ring-offset-2 ring-offset-surface-container-lowest" width="96" height="96" loading="lazy" />
             <span class="font-headline-sm text-headline-sm font-bold text-on-surface" title="Rafael Jared Peña Hernández">Rafael Peña</span>
             <span class="font-label-sm text-label-sm font-bold bg-primary text-on-primary px-3 py-1 rounded-full">Fundador y CEO</span>
             <span class="font-body-sm text-body-sm text-on-surface-variant">Lidera la visión de VozSegura y las alianzas con familias, bancos y municipios.</span>
           </li>
-          <li class="flex flex-col items-center text-center gap-2">
-            <span class="w-24 h-24 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-headline-md text-headline-md font-extrabold shadow-md ring-4 ring-surface-container-lowest" aria-hidden="true">WC</span>
+          <li class="flex flex-col items-center text-center gap-1.5">
+            <img src="assets/img/equipo/williams-concha.png" alt="Foto de Williams Concha" class="w-24 h-24 rounded-full object-cover object-[50%_25%] bg-surface-container shadow-md ring-4 ring-primary-fixed-dim ring-offset-2 ring-offset-surface-container-lowest" width="96" height="96" loading="lazy" />
             <span class="font-headline-sm text-headline-sm font-bold text-on-surface" title="Williams Joel Concha Salirrosas">Williams Concha</span>
             <span class="font-label-sm text-label-sm font-bold text-primary">Director de Tecnología</span>
             <span class="font-body-sm text-body-sm text-on-surface-variant">Construye la app, la infraestructura y la protección de los datos de cada familia.</span>
           </li>
-          <li class="flex flex-col items-center text-center gap-2">
-            <span class="w-24 h-24 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center justify-center font-headline-md text-headline-md font-extrabold shadow-md ring-4 ring-surface-container-lowest" aria-hidden="true">YR</span>
+          <li class="flex flex-col items-center text-center gap-1.5">
+            <img src="assets/img/equipo/yvan-reyes.png" alt="Foto de Yvan Reyes" class="w-24 h-24 rounded-full object-cover object-[50%_25%] bg-surface-container shadow-md ring-4 ring-secondary-fixed-dim ring-offset-2 ring-offset-surface-container-lowest" width="96" height="96" loading="lazy" />
             <span class="font-headline-sm text-headline-sm font-bold text-on-surface" title="Yvan Aaron Alonso Reyes Centeno">Yvan Reyes</span>
             <span class="font-label-sm text-label-sm font-bold text-primary">Director de IA y Biometría de Voz</span>
             <span class="font-body-sm text-body-sm text-on-surface-variant">Entrena el modelo que distingue una voz real de una voz clonada en segundos.</span>
           </li>
-          <li class="flex flex-col items-center text-center gap-2">
-            <span class="w-24 h-24 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-headline-md text-headline-md font-extrabold shadow-md ring-4 ring-surface-container-lowest" aria-hidden="true">FS</span>
+          <li class="flex flex-col items-center text-center gap-1.5">
+            <img src="assets/img/equipo/fiana-sakiyama.png" alt="Foto de Fiana Sakiyama" class="w-24 h-24 rounded-full object-cover object-[50%_25%] bg-surface-container shadow-md ring-4 ring-tertiary-fixed-dim ring-offset-2 ring-offset-surface-container-lowest" width="96" height="96" loading="lazy" />
             <span class="font-headline-sm text-headline-sm font-bold text-on-surface" title="Fiana Sakiyama Sulca">Fiana Sakiyama</span>
             <span class="font-label-sm text-label-sm font-bold text-primary">Directora de Producto y Experiencia</span>
             <span class="font-body-sm text-body-sm text-on-surface-variant">Diseña cada pantalla para que un adulto mayor la use sin ayuda y sin estrés.</span>
           </li>
-          <li class="flex flex-col items-center text-center gap-2">
-            <span class="w-24 h-24 rounded-full bg-error-container text-on-error-container flex items-center justify-center font-headline-md text-headline-md font-extrabold shadow-md ring-4 ring-surface-container-lowest" aria-hidden="true">FO</span>
+          <li class="flex flex-col items-center text-center gap-1.5">
+            <img src="assets/img/equipo/franco-ochoa.png" alt="Foto de Franco Ochoa" class="w-24 h-24 rounded-full object-cover object-[50%_25%] bg-surface-container shadow-md ring-4 ring-error-container ring-offset-2 ring-offset-surface-container-lowest" width="96" height="96" loading="lazy" />
             <span class="font-headline-sm text-headline-sm font-bold text-on-surface" title="Franco Leandro Ochoa López">Franco Ochoa</span>
             <span class="font-label-sm text-label-sm font-bold text-primary">Director de Marketing y Comunidad</span>
             <span class="font-body-sm text-body-sm text-on-surface-variant">Acerca VozSegura a las familias con contenido, talleres y el blog de prevención.</span>
@@ -224,6 +235,7 @@
         </div>
       </div>
     </section>
+
 
   <!-- =========================================================
        FOOTER
@@ -249,11 +261,21 @@
     <div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin py-space-2xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl">
       <div class="flex flex-col gap-space-sm">
         <div class="flex items-center gap-space-sm">
-          <span class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span></span>
+          <img src="assets/img/icono-vozsegura.png" alt="" class="w-10 h-10 rounded-lg bg-white object-cover ring-1 ring-primary-fixed" width="40" height="40" loading="lazy" />
           <span class="font-headline-sm text-headline-sm text-primary font-bold">VozSegura</span>
         </div>
         <p class="font-body-md text-body-md text-on-surface-variant">Tranquilidad y protección en llamadas para adultos mayores y sus familias frente a estafas de voz sintética.</p>
         <p class="flex items-center gap-space-sm mt-space-xs font-label-sm text-label-sm text-secondary font-bold"><span class="inline-block w-3 h-3 rounded-full bg-secondary"></span>Monitoreo Activo 24/7</p>
+        <ul class="flex items-center gap-2 mt-space-xs" aria-label="Síguenos en redes sociales">
+          <li><a href="https://www.instagram.com/vozseguraia.oficial/" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en Instagram (abre en una pestaña nueva)" title="Instagram" data-track="click_social_instagram"
+       class="w-10 h-10 rounded-full bg-[linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/@vozseguraia.oficial" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en TikTok (abre en una pestaña nueva)" title="TikTok" data-track="click_social_tiktok"
+       class="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/@VozSeguraIAOficial" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en YouTube (abre en una pestaña nueva)" title="YouTube" data-track="click_social_youtube"
+       class="w-10 h-10 rounded-full bg-[#FF0000] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5.2 3-5.2 3z" fill="#FF0000"/></svg></a></li>
+          <li><a href="https://www.facebook.com/people/VozSegura/61596625523015/" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en Facebook (abre en una pestaña nueva)" title="Facebook" data-track="click_social_facebook"
+       class="w-10 h-10 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4z"/></svg></a></li>
+        </ul>
       </div>
 
       <nav class="flex flex-col gap-space-sm" aria-labelledby="footer-guias">
@@ -315,7 +337,7 @@
           <div class="flex items-start justify-between gap-space-md">
             <div class="flex items-center gap-space-md">
               <div class="hidden sm:flex w-20 h-20 rounded-xl bg-surface-container items-center justify-center p-1 shadow-sm shrink-0 overflow-hidden">
-                <img src="assets/img/vozy-mascota.png" alt="Mascota protectora VozSegura con escudo" class="w-full h-full object-contain" width="80" height="80" />
+                <img src="assets/img/icono-vozsegura.png" alt="Mascota protectora VozSegura con escudo" class="w-full h-full object-contain" width="80" height="80" />
               </div>
               <div class="flex flex-col">
                 <span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">shield</span>Herramienta Oficial VozSegura</span>
@@ -508,13 +530,28 @@
   </div>
 
   <!-- =========================================================
+       REDES SOCIALES (barra lateral fija, pantallas anchas)
+       ========================================================= -->
+  <aside class="hidden min-[1360px]:flex fixed left-3 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-2.5 px-1.5 py-space-sm rounded-full bg-surface-container-lowest shadow-xl" aria-label="Síguenos en redes sociales">
+    <span class="font-label-sm text-[11px] leading-none font-extrabold tracking-[0.2em] uppercase text-primary [writing-mode:vertical-rl] rotate-180 mb-1">Síguenos</span>
+    <a href="https://www.instagram.com/vozseguraia.oficial/" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en Instagram (abre en una pestaña nueva)" title="Instagram" data-track="click_social_instagram"
+       class="w-10 h-10 rounded-full bg-[linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://www.tiktok.com/@vozseguraia.oficial" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en TikTok (abre en una pestaña nueva)" title="TikTok" data-track="click_social_tiktok"
+       class="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    <a href="https://www.youtube.com/@VozSeguraIAOficial" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en YouTube (abre en una pestaña nueva)" title="YouTube" data-track="click_social_youtube"
+       class="w-10 h-10 rounded-full bg-[#FF0000] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5.2 3-5.2 3z" fill="#FF0000"/></svg></a>
+    <a href="https://www.facebook.com/people/VozSegura/61596625523015/" target="_blank" rel="noopener noreferrer" aria-label="VozSegura en Facebook (abre en una pestaña nueva)" title="Facebook" data-track="click_social_facebook"
+       class="w-10 h-10 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-md hover:scale-110 transition-transform"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4z"/></svg></a>
+  </aside>
+
+  <!-- =========================================================
        ASISTENTE FLOTANTE "VOZY"
        ========================================================= -->
   <div id="vozy" class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-3">
     <section id="vozy-panel" class="hidden fade-in w-[calc(100vw-2rem)] sm:w-[420px] max-h-[calc(100vh-7.5rem)] bg-surface-container-lowest rounded-2xl shadow-2xl overflow-hidden flex-col" role="dialog" aria-label="Chat con Vozy, asistente virtual">
       <header class="bg-primary text-on-primary px-space-md py-space-sm flex items-center justify-between gap-space-sm">
         <div class="flex items-center gap-space-sm min-w-0">
-          <img src="assets/img/vozy-mascota.png" alt="" class="w-12 h-12 rounded-full bg-white object-cover object-top shrink-0" width="48" height="48" />
+          <img src="assets/img/icono-vozsegura.png" alt="" class="w-12 h-12 rounded-full bg-white object-contain p-0.5 shrink-0" width="48" height="48" />
           <div class="min-w-0">
             <h2 class="font-headline-sm text-headline-sm font-bold leading-tight">Vozy</h2>
             <p class="font-label-sm text-label-sm text-on-primary-container flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>Asistente en línea · responde con calma</p>

@@ -25,8 +25,12 @@ vozsegura_/
 │   ├── css/styles.css          # Estilos base, foco accesible, animaciones
 │   ├── js/tailwind-config.js   # Tokens de diseño exportados de Stitch (colores, tipografía, espaciado)
 │   ├── js/main.js              # Lógica compartida: menú, semáforo, test, formularios, FAQ, blog, Vozy
-│   ├── img/logo.svg            # Favicon (escudo + ondas de voz)
-│   ├── img/vozy-mascota.png    # Mascota Vozy
+│   ├── img/icono-vozsegura.png # Favicon, logo del encabezado y avatar de Vozy
+│   ├── img/vozy-escudo.png     # Mascota con escudo (sección Nosotros y video)
+│   ├── img/logo.svg            # Logo anterior (escudo + ondas), ya no se usa
+│   ├── img/logo-vozsegura.png  # Logo HD completo con texto (vista previa al compartir)
+│   ├── img/equipo/             # Fotos del equipo (sección Nosotros)
+│   ├── img/vozy-mascota.png    # Mascota anterior, ya no se usa
 │   └── img/qr-descarga.svg     # QR que abre descarga.html
 ├── .github/workflows/deploy.yml  # Deploy automático a GitHub Pages
 └── .nojekyll

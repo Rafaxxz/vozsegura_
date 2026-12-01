@@ -507,7 +507,7 @@
     const bot = from === "vozy";
     wrap.className = "fade-in flex items-start gap-2 " + (bot ? "" : "flex-row-reverse");
     wrap.innerHTML = bot
-      ? '<img src="assets/img/vozy-mascota.png" alt="" class="w-10 h-10 rounded-full bg-white object-cover object-top shadow-sm shrink-0" width="40" height="40" />'
+      ? '<img src="assets/img/icono-vozsegura.png" alt="" class="w-10 h-10 rounded-full bg-white object-contain p-0.5 shadow-sm shrink-0" width="40" height="40" />'
       : "";
     const col = document.createElement("div");
     col.className = "flex flex-col gap-1 max-w-[85%] " + (bot ? "items-start" : "items-end");
@@ -722,6 +722,7 @@
     frame.title = "Video de presentación de VozSegura";
     frame.allow = "autoplay; encrypted-media; picture-in-picture";
     frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin"; // YouTube exige el origen de la página
     frame.className = "absolute inset-0 w-full h-full";
     video.replaceChildren(frame);
     track("intro_video_play");
